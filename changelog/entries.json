@@ -1,0 +1,30 @@
+[
+  {
+    "date": "2026-12-06",
+    "title": "More texture packs, and a tidier Custom Textures page",
+    "changes": [
+      { "tag": "new", "area": "Textures", "text": "Four more texture packs: Toy Car, Prism, Looshy and Fat Cat. They switch on and off as whole packs, one at a time." },
+      { "tag": "new", "area": "Textures", "text": "Hypixel+ joins Rubix's Pack and FurfSky as an item pack, with thousands of textures to pick one by one." },
+      { "tag": "change", "area": "Textures", "text": "Custom Textures now shows each pack as a card with the pack's own picture, in two groups: item packs and resource packs. Item packs show how many textures they have." },
+      { "tag": "change", "area": "Textures", "text": "The Custom Textures page has a Back button and a title, and all the cards fit without scrolling." },
+      { "tag": "change", "area": "Menu", "text": "Items in the Rubix menu are drawn sharper, because the menu now uses a whole-number GUI scale while it is open." },
+      { "tag": "fix", "area": "Storage overlay", "text": "The storage overlay is much smoother when moving the mouse and clicking. Drawing its pages went from about 100 ms to about 2 ms for each frame." },
+      { "tag": "fix", "area": "Textures", "text": "The Hyperion was missing from Rubix's Pack. It is back." },
+      { "tag": "fix", "area": "Menu", "text": "The \"On from another pack\" note in the item list is readable on the white colour schemes." }
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "title": "FurfSky, worn armor and a lot of storage overlay options",
+    "changes": [
+      { "tag": "new", "area": "Textures", "text": "FurfSky Reborn is an item pack, all off by default like Rubix's Pack. Its list has two tabs, Weapons/Armor and Items, and includes the flares." },
+      { "tag": "new", "area": "Textures", "text": "Armor from an item pack can now show on your character, not only in item icons. A button in the item list, \"Armor on you\", turns this on or off.", "note": "Still being tested" },
+      { "tag": "new", "area": "Storage overlay", "text": "A Box size setting makes the pages larger or smaller." },
+      { "tag": "new", "area": "Storage overlay", "text": "Separate Background and Boxes colours: Default (follows the menu theme), Light (the game's grey), Dark, Midnight and Forest." },
+      { "tag": "new", "area": "Menu", "text": "White and Off White menu colours, with readable buttons and text." },
+      { "tag": "change", "area": "Storage overlay", "text": "Items are sharper and sit properly inside their boxes, the inventory stays centred when the value list is shown, and the value list text is easier to read." },
+      { "tag": "fix", "area": "Textures", "text": "Attuning a Pyrochaos or Deathripper dagger now changes its texture straight away, without the item dipping and coming back." },
+      { "tag": "remove", "area": "Textures", "text": "The Hellfire Rod is no longer in Rubix's Pack." }
+    ]
+  }
+]
